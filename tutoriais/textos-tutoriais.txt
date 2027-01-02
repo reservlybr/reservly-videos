@@ -1,0 +1,14 @@
+TUTORIAIS DA RESERVLY
+Use o texto como está.
+
+Tutorial 2
+Vídeo: reservly-tutorial-02-configuracao-inicial.mp4
+Capa: reservly-tutorial-02-configuracao-inicial-capa.jpg
+Título: Configuração inicial da Reservly: do cadastro ao primeiro agendamento
+
+Descrição:
+Confirme os dados, escolha os serviços, monte a agenda e compartilhe a sua página.
+
+No painel, abra Sistema > Configuração inicial.
+
+Teste a Reservly por 30 dias, grátis e sem cartão: https://reservly.com.br
